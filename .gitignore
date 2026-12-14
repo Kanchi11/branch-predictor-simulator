@@ -1,0 +1,7 @@
+sim
+smp_cache
+*.o
+*.dSYM/
+test_out/
+traces/*.txt
+.DS_Store
